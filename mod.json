@@ -1,8 +1,8 @@
 {
-	"geode": "5.11.2",
+	"geode": "6.1.0",
 	"gd": {
-		"android": "2.2081",
-		"win": "2.2081"
+		"android": "2.2091",
+		"win": "2.2091"
 	},
 	"id": "myriam.live-collab",
 	"name": "Live Collab",
