@@ -379,7 +379,7 @@ class $modify(CollabEditor, LevelEditorLayer) {
     void collabSendDiff(collab::Diff const& diff) {
         std::string body = collab::encodeDiff(diff);
         if (body.size() > kCompressOver) {
-            Session::get().send('Z', std::string(ZipUtils::compressString(body, false, 0)));
+                    Session::get().send('Z', std::string(ZipUtils::compressString(body, false, 0, 0)));
         } else {
             Session::get().send('D', body);
         }
@@ -399,7 +399,7 @@ class $modify(CollabEditor, LevelEditorLayer) {
         f->lastFullSent = now();
         std::string level = this->getLevelString();
         FullLevel full;
-        full.compressed = std::string(ZipUtils::compressString(level, false, 0));
+             full.compressed = std::string(ZipUtils::compressString(level, false, 0, 0));
         if (m_level) {
             full.audioTrack = m_level->m_audioTrack;
             full.songID = m_level->m_songID;
